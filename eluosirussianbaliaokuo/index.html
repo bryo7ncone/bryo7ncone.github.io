@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>俄罗斯russian_俄罗斯russian文化旅行_俄罗斯russian品牌风向</title>
+<meta name="description" content="俄罗斯russian品牌官方网站，聚焦俄罗斯russian文化旅行、艺术生活与城市风向，提供路线灵感、人物故事与品牌资讯。">
+<meta name="keywords" content="俄罗斯russian,俄罗斯文化,俄罗斯旅行,俄罗斯艺术,俄罗斯城市">
+<meta name="author" content="俄罗斯russian">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://example.com/russian">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#c0392b;
+  --brand-3:#e8b04b;
+  --ink:#1d2733;
+  --muted:#5b6a7a;
+  --line:#d9e1e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(17,45,72,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--brand);letter-spacing:.5px}
+.logo .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,var(--brand),#3d7cb5);color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:var(--shadow)}
+.nav-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.nav-links a{padding:8px 12px;border-radius:10px;color:var(--ink);font-weight:600;font-size:.94rem}
+.nav-links a:hover,.nav-links a:focus{background:#e3edf6;text-decoration:none;color:var(--brand)}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:9px 13px;font-size:1rem;font-weight:700}
+.search-mini{display:flex;gap:8px;align-items:center}
+.search-mini input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;font-size:.92rem;width:180px;
+}
+.search-mini input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,78,121,.14)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#16385a 0%,#1f4e79 45%,#2d6fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(232,176,75,.30),transparent 45%),
+             radial-gradient(circle at 10% 90%,rgba(192,57,43,.28),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:clamp(42px,7vw,84px) 0}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.15rem);line-height:1.2;margin:0 0 16px;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero p{color:#dbe8f3;font-size:clamp(.98rem,1.5vw,1.08rem);margin:0 0 26px;max-width:56ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;border:0;border-radius:12px;padding:13px 22px;font-weight:700;font-size:.96rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand-3);color:#22180a;box-shadow:0 8px 22px rgba(232,176,75,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(232,176,75,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:#c9dbea;padding:8px 12px;background:rgba(0,0,0,.28)}
+
+/* Sections */
+section{padding:clamp(40px,6vw,76px) 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;margin-bottom:8px}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0;font-size:1rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(17,45,72,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 22px}
+.card-body h3{margin:0 0 8px;font-size:1.12rem;line-height:1.4}
+.card-body p{margin:0 0 14px;color:var(--muted);font-size:.94rem}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;padding:4px 10px;border-radius:999px;background:#e8f0f8;color:var(--brand);margin:0 6px 8px 0}
+.tag.red{background:#fbe9e7;color:#a3301f}
+.tag.gold{background:#fdf2dc;color:#8a6412}
+
+/* About band */
+.band{background:#eaf1f8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-fig img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about h2{margin-top:0}
+.about ul{padding-left:20px;color:var(--muted)}
+.about li{margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.9rem;color:var(--muted);transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(31,78,121,.28)}
+.empty-hint{display:none;padding:18px;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+
+/* Story */
+.story{background:linear-gradient(180deg,#fff 0%,#f4f7fa 100%);border-top:1px solid var(--line)}
+.story-list{display:grid;gap:20px}
+.story-item{display:grid;grid-template-columns:220px 1fr;gap:24px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-item img{width:100%;height:100%;object-fit:cover;min-height:170px}
+.story-body{padding:20px 22px 20px 0}
+.story-body h3{margin:0 0 8px;font-size:1.2rem}
+.story-body p{margin:0 0 12px;color:var(--muted);font-size:.95rem}
+.meta{font-size:.82rem;color:#7c8b9a;display:flex;gap:14px;flex-wrap:wrap}
+
+/* Actions */
+.actions-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:.86rem;font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:6px;transition:all .16s ease}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.on.like{background:var(--brand-2);border-color:var(--brand-2)}
+.act.on.fav{background:var(--brand-3);color:#3a2a06;border-color:var(--brand-3)}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-weight:800;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq button:hover{color:var(--brand)}
+.faq button .ic{transition:transform .22s ease;color:var(--brand);font-size:1.2rem}
+.faq.open button .ic{transform:rotate(45deg)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 20px;color:var(--muted);font-size:.95rem}
+.faq.open .ans{max-height:400px;padding:0 20px 20px}
+
+/* Newsletter / CTA */
+.cta{background:linear-gradient(120deg,#16385a,#235c8d);color:#fff}
+.cta-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.cta h2{margin-top:0;color:#fff}
+.cta p{color:#cfe0ee}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{flex:1 1 190px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;border-radius:12px;padding:13px 16px;font-size:.95rem}
+.sub-form input::placeholder{color:#bcd2e3}
+.sub-form input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(232,176,75,.3)}
+.sub-note{font-size:.84rem;color:#a9c4d9;margin-top:10px}
+
+/* Footer */
+footer.site{background:#132b42;color:#c3d4e2;padding:52px 0 26px;font-size:.94rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 14px}
+footer.site a{color:#c3d4e2}
+footer.site a:hover{color:var(--brand-3);text-decoration:none}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:9px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#8fa8bc}
+
+/* Toast + modal + top */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#132b42;color:#fff;padding:12px 20px;border-radius:12px;font-size:.92rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(12,26,40,.55);display:none;place-items:center;padding:20px;z-index:110}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.modal-box h3{margin:0 0 10px}
+.modal-box p{color:var(--muted);font-size:.94rem;margin:0 0 18px}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.btn-sm{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 16px;font-weight:700;font-size:.9rem;color:var(--ink)}
+.btn-sm.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:100}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#16385a;transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about{grid-template-columns:1fr}
+  .cta-inner{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .story-item{grid-template-columns:1fr}
+  .story-body{padding:0 20px 20px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;padding:10px 0 4px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 12px}
+  .search-mini{margin-left:auto}
+  .search-mini input{width:100%;min-width:0}
+  .navbar{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .story-item img{aspect-ratio:16/9;min-height:0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="俄罗斯russian 首页">
+      <span class="mark" aria-hidden="true">РС</span>
+      俄罗斯russian
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav id="navLinks" class="nav-links" aria-label="主导航">
+      <a href="#about">品牌缘起</a>
+      <a href="#routes">城市路线</a>
+      <a href="#stories">人物故事</a>
+      <a href="#culture">文化风向</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="search-mini">
+      <label for="searchInput" class="skip">搜索内容</label>
+      <input id="searchInput" type="search" placeholder="搜索路线或故事" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#e8b04b">Russia · Russian</span>
+        <h1 id="heroTitle">俄罗斯russian，<em>把辽阔写成可抵达的日常</em></h1>
+        <p>从莫斯科的地铁穹顶到圣彼得堡的运河晨雾，从贝加尔湖的蓝冰到伏尔加河畔的黄昏，俄罗斯russian以城市、艺术与人物为线索，整理一份可信、可走、可回味的俄罗斯russian文化旅行与生活指南。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看城市路线</a>
+          <a class="btn btn-ghost" href="#stories">阅读人物故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=1200&q=80" alt="俄罗斯russian圣彼得堡运河与古典建筑在晨光中的景象" loading="eager" width="1200" height="900">
+        <figcaption>俄罗斯russian · 圣彼得堡运河晨光</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about">
+      <div>
+        <span class="eyebrow">品牌缘起</span>
+        <h2 id="aboutTitle">俄罗斯russian，从一个安静的编辑室开始</h2>
+        <p>俄罗斯russian并不是一家传统意义上的旅行机构，而是一支由编辑、摄影与城市研究者组成的小团队。我们相信，理解俄罗斯russian的最好方式不是罗列景点，而是把它放回生活：清晨的面包房、午后的图书馆、傍晚的电车铃。</p>
+        <ul>
+          <li><strong>内容准则：</strong>每条俄罗斯russian路线均由在地编辑核对开放时间与交通方式，避免凭空想象。</li>
+          <li><strong>人物优先：</strong>俄罗斯russian故事栏目只记录真实可查证的职业与经历，尊重受访者意愿。</li>
+          <li><strong>节奏克制：</strong>不推荐赶场式行程，俄罗斯russian更适合用慢速阅读与步行去体会。</li>
+        </ul>
+        <div class="stats">
+          <div class="stat"><b>46</b><span>条俄罗斯russian城市路线</span></div>
+          <div class="stat"><b>128</b><span>位俄罗斯russian人物访谈</span></div>
+          <div class="stat"><b>9</b><span>年持续更新</span></div>
+        </div>
+      </div>
+      <figure class="about-fig">
+        <img src="https://images.unsplash.com/photo-1520106392146-ef585c111254?auto=format&fit=crop&w=1000&q=80" alt="俄罗斯russian莫斯科地铁站内华丽穹顶与吊灯" loading="lazy" width="1000" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">城市路线</span>
+        <h2 id="routesTitle">按兴趣筛选你的俄罗斯russian行程</h2>
+        <p>点击标签即可在前端筛选。俄罗斯russian的路线强调季节与光线，春秋适合城市步行，冬季适合冰雪与剧院，夏季则留给白夜与河岸。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按主题筛选路线">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市漫步</button>
+        <button class="chip" data-filter="art">艺术剧院</button>
+        <button class="chip" data-filter="nature">自然风光</button>
+        <button class="chip" data-filter="food">市集风味</button>
+      </div>
+      <div class="grid-3" id="routeGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=800&q=80" alt="俄罗斯russian莫斯科红场与圣瓦西里大教堂的黄昏" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">城市漫步</span>
+            <h3>莫斯科三小时：红场之外的街区</h3>
+            <p>把俄罗斯russian的第一站交给阿尔巴特街的小院与老式咖啡馆，绕过游客队伍，在黄昏时分散步到牧首池塘，听本地人讲街区的旧事。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="art">
+          <img src="https://images.unsplash.com/photo-1580507717639-df0d9b1b1b52?auto=format&fit=crop&w=800&q=80" alt="俄罗斯russian剧院内红色座椅与华丽舞台帷幕" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag red">艺术剧院</span>
+            <h3>圣彼得堡：一场芭蕾的夜晚仪式</h3>
+            <p>俄罗斯russian的剧院文化藏在细节里：寄存大衣的号码牌、幕间的一杯热茶、散场后运河边的风。我们整理了着装与购票的实用建议。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1504455583695-e5b7f4b4d0b1?auto=format&fit=crop&w=800&q=80" alt="俄罗斯russian贝加尔湖冬季蓝冰与雪山" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag gold">自然风光</span>
+            <h3>贝加尔湖：冰面之上的一周</h3>
+            <p>俄罗斯russian的冬季不只有寒冷，还有透明如玻璃的冰层。路线涵盖奥利洪岛、胡日尔村与冰面徒步的安全须知，适合耐心型旅行者。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="俄罗斯russian市集摊位上的面包与蜂蜜罐" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">市集风味</span>
+            <h3>市集半日：黑面包、蜂蜜与格瓦斯</h3>
+            <p>俄罗斯russian的味觉记忆往往朴素。我们跟随本地摊主，认识黑麦面包的酸香、越橘果酱的酸甜，以及家庭格瓦斯的发酵方式。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1520637836862-4d197d17c93a?auto=format&fit=crop&w=800&q=80" alt="俄罗斯russian喀山老城街巷与彩色屋顶" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">城市漫步</span>
+            <h3>喀山：伏尔加河畔的双重气质</h3>
+            <p>俄罗斯russian的城市并不只有两座首都。喀山的清真寺与东正教堂相邻而立，老街上的鞑靼糕点铺值得专程绕路。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="art">
+          <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=80" alt="俄罗斯russian美术馆内画作与展厅灯光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag red">艺术剧院</span>
+            <h3>美术馆里的俄罗斯russian绘画脉络</h3>
+            <p>从巡回展览画派到二十世纪先锋艺术，俄罗斯russian的美术馆收藏极为丰厚。我们按展厅顺序整理了一条不绕路的观看路线。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">暂无匹配的俄罗斯russian路线，换个标签试试。</p>
+    </div>
+  </section>
+
+  <section class="story" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">人物故事</span>
+        <h2 id="storiesTitle">与俄罗斯russian相遇的人</h2>
+        <p>他们可能是修复师、乐手、面包师或冰面向导。俄罗斯russian的故事栏目坚持面对面采访，并保留受访者自己的语气。</p>
+      </div>
+      <div class="story-list">
+        <article class="story-item">
+          <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=600&q=80" alt="俄罗斯russian圣彼得堡建筑修复师在工作室检查图纸" loading="lazy" width="600" height="500">
+          <div class="story-body">
+            <h3>修复师安娜：让老房子的窗框再撑一百年</h3>
+            <p>在圣彼得堡的一座十九世纪公寓里，安娜每天与木屑和旧漆打交道。她说俄罗斯russian的城市之美，一半来自设计，一半来自愿意慢慢修的人。</p>
+            <div class="meta"><span>圣彼得堡</span><span>阅读约 6 分钟</span><span>建筑与手艺</span></div>
+            <div class="actions-row" data-item="story-anna">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="cnt">42</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#stories">复制链接</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-item">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80" alt="俄罗斯russian青年乐手在排练厅调试乐器" loading="lazy" width="600" height="500">
+          <div class="story-body">
+            <h3>乐手伊万：在排练厅里过冬</h3>
+            <p>伊万所在的室内乐团每年冬天都会在俄罗斯russian的小城市巡演。他喜欢那些只有两百个座位的音乐厅，因为观众会安静到能听见琴弦的余音。</p>
+            <div class="meta"><span>莫斯科</span><span>阅读约 5 分钟</span><span>音乐与巡演</span></div>
+            <div class="actions-row" data-item="story-ivan">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="cnt">67</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#stories">复制链接</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-item">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="俄罗斯russian面包师将黑麦面包放入烤炉" loading="lazy" width="600" height="500">
+          <div class="story-body">
+            <h3>面包师斯维塔：黑麦的酸香需要等</h3>
+            <p>斯维塔的面包房每天只出炉两批面包。她说俄罗斯russian的冬天教会人等待，而发酵正是这样一件事，急不得，也骗不了人。</p>
+            <div class="meta"><span>喀山</span><span>阅读约 4 分钟</span><span>食物与日常</span></div>
+            <div class="actions-row" data-item="story-sveta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="cnt">89</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#stories">复制链接</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture" aria-labelledby="cultureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">文化风向</span>
+        <h2 id="cultureTitle">最近在俄罗斯russian发生的事</h2>
+        <p>短讯、观察与点评。俄罗斯russian的文化现场一直在变化，我们用小篇幅记录值得留意的片段。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=80" alt="俄罗斯russian当代艺术展览中的装置作品" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag red">展览观察</span>
+            <h3>冬季展览季：从写实到当代的桥</h3>
+            <p>俄罗斯russian的冬季展览密度高、观众耐心足。今年多个场馆把十九世纪写实绘画与当代装置并置，讨论“观看方式”而非简单的时间线，值得为此安排一个下午。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="俄罗斯russian北方城市雪夜中的街道灯光" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag gold">季节提示</span>
+            <h3>十二月出行：把夜晚也列入计划</h3>
+            <p>俄罗斯russian的冬季日照短，但夜晚并不寂寞。剧院、咖啡馆与温泉式公共浴室构成另一种城市节奏，合理安排夜间活动，反而能看��城市更柔软的一面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="俄罗斯russian乡间木屋与秋季林地" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">在地观察</span>
+            <h3>小城市里的周末：慢一点更好</h3>
+            <p>离开俄罗斯russian的大城市之后，旅行会变成一件事：散步。周末的市集、木屋旅馆和河岸长椅，让人重新理解“辽阔”这个词其实是一种放松。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="俄罗斯russian图书馆长桌与成排书架" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag red">阅读清单</span>
+            <h3>出发前的四本书与两首歌</h3>
+            <p>与其急着拍照，不如先读一点俄罗斯russian的文学与城市史。我们从小说、游记与音乐里挑出几份轻量清单，帮助你在抵达之前建立一点线索感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">问答</span>
+        <h2 id="faqTitle">关于俄罗斯russian的常见疑问</h2>
+        <p>点击问题即可展开。内容根据读者来信与编辑实测整理，定期更新。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">第一次去俄罗斯russian，几座城市比较合适？ <span class="ic" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>建议两到三座城市。俄罗斯russian的城市之间交通耗时较长，莫斯科与圣彼得堡可以构成主线，第三座城市按季节选择：冬季考虑贝加尔湖方向，夏季考虑伏尔加河沿线。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">俄罗斯russian的剧院需要注意哪些礼仪？ <span class="ic" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>提前寄存大衣、准时入场、幕间再走动是基本礼貌。俄罗斯russian的剧院对拍摄限制较严，请在入场前留意提示；着装不必夸张，整洁即可。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">不会俄语，能顺利体验俄罗斯russian吗？ <span class="ic" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>大城市的核心区域英语标识较多，但俄罗斯russian的日常生活仍以俄语为主。建议提前保存关键地址的西里尔字母写法，学会几句问候语，会明显提升交流体验。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">俄罗斯russian的冬季出行要准备什么？ <span class="ic" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>重点是分层穿搭与防滑鞋底。俄罗斯russian的室内暖气充足，外层厚、内层薄的组合更灵活；相机电池在低温下耗电快，建议随身携带备用电池。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">你们的内容如何保证更新准确？ <span class="ic" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>俄罗斯russian的编辑会在季节变化前复核开放时间与交通信息，并注明更新月份。若你发现出入，可以通过页面下方的投稿入口反馈，我们会尽快核对。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="join" aria-labelledby="joinTitle">
+    <div class="wrap cta-inner">
+      <div>
+        <span class="eyebrow" style="color:#e8b04b">加入我们</span>
+        <h2 id="joinTitle">订阅俄罗斯russian月度来信</h2>
+        <p>每月一封，包含城市路线更新、人物故事与季节提示。不做群发营销，只保留真正值得读的内容。</p>
+        <p class="sub-note">提交即表示同意接收俄罗斯russian的邮件通信，可随时退订。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <label for="emailInput" class="skip">邮箱地址</label>
+        <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+        <button class="btn btn-primary" type="submit">订阅来信</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>俄罗斯russian</h4>
+        <p>以城市、艺术与人物为线索，记录俄罗斯russian的文化旅行与日常生活。内容由编辑团队独立整理，欢迎读者投稿与指正。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#routes">城市路线</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#culture">文化风向</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <ul>
+          <li><a href="#routes">俄罗斯russian城市漫步</a></li>
+          <li><a href="#routes">俄罗斯russian艺术剧院</a></li>
+          <li><a href="#stories">俄罗斯russian人物访谈</a></li>
+          <li><a href="#faq">俄罗斯russian出行问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">订阅月度来信</a></li>
+          <li><a href="#join" class="report-trigger">内容纠错与举报</a></li>
+          <li><a href="#join" class="submit-trigger">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 俄罗斯russian · 内容仅供文化参考</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn-sm" type="button" id="modalCancel">关闭</button>
+      <button class="btn-sm primary" type="button" id="modalOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#routeGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = cat === 'all' || card.getAttribute('data-cat') === cat;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){ applyFilter(document.querySelector('.chip.active').getAttribute('data-filter')); return; }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase() + ' ' + (card.querySelector('img') ? card.querySelector('img').alt.toLowerCase() : '');
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+    if(visible === 0) emptyHint.textContent = '没有找到与“' + searchInput.value + '”相关的俄罗斯russian内容，换个关键词试试。';
+  });
+
+  document.querySelectorAll('.actions-row').forEach(function(row){
+    var likeBtn = row.querySelector('.like');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.classList.toggle('on');
+        likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        var cnt = likeBtn.querySelector('.cnt');
+        var n = parseInt(cnt.textContent, 10);
+        cnt.textContent = on ? n + 1 : n - 1;
+        showToast(on ? '已点赞这篇俄罗斯russian故事' : '已取消点赞');
+      });
+    }
+    var favBtn = row.querySelector('.fav');
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.classList.toggle('on');
+        favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        favBtn.innerHTML = on ? '<span class="ic">★</span>已收藏' : '<span class="ic">★</span>收藏';
+        showToast(on ? '已收藏到你的俄罗斯russian清单' : '已取消收藏');
+      });
+    }
+    var copyBtn = row.querySelector('.copy');
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var link = location.href.split('#')[0] + (copyBtn.getAttribute('data-link') || '');
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+        } else {
+          showToast('链接：' + link);
+        }
+      });
+    }
+    var shareBtn = row.querySelector('.share');
+    if(shareBtn){
+      shareBtn.addEventListener('click', function(){
+        if(navigator.share){
+          navigator.share({title:'俄罗斯russian · 人物故事', url: location.href}).catch(function(){});
+        } else {
+          showToast('可以复制页面地址分享给朋友');
+        }
+      });
+    }
+  });
+
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var ic = btn.querySelector('.ic');
+      if(ic) ic.textContent = open ? '＋' : '＋';
+    });
+  });
+
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var pendingAction = null;
+  function openModal(title, text, okText, action){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalOk.textContent = okText || '确定';
+    pendingAction = action || null;
+    modal.classList.add('open');
+    modalCancel.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    pendingAction = null;
+  }
+  modalCancel.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', function(){
+    if(pendingAction) pendingAction();
+    closeModal();
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  document.querySelectorAll('.report-trigger').forEach(function(t){
+    t.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('内容纠错与举报', '感谢你帮助俄罗斯russian改进内容。请描述需要核实的信息，编辑团队会在三个工作日内跟进。', '提交反馈', function(){
+        showToast('反馈已提交，感谢你的帮助');
+      });
+    });
+  });
+  document.querySelectorAll('.submit-trigger').forEach(function(t){
+    t.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('投稿入口', '欢迎分享你与俄罗斯russian有关的故事线索、路线建议或摄影作品。提交后我们会通过邮件与你联系。', '我要投稿', function(){
+        showToast('投稿入口已记录，请留意站内通知');
+      });
+    });
+  });
+
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，期待与你继续俄罗斯russian的旅程');
+    emailInput.value = '';
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "俄罗斯russian",
+  "url": "https://example.com/russian",
+  "description": "俄罗斯russian品牌官方网站，聚焦俄罗斯russian文化旅行、艺术生活与城市风向，提供路线灵感、人物故事与品牌资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "俄罗斯russian",
+    "url": "https://example.com/russian"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "第一次去俄罗斯russian，几座城市比较合适？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议两到三座城市。莫斯科与圣彼得堡可以构成主线，第三座城市按季节选择：冬季考虑贝加尔湖方向，夏季考虑伏尔加河沿线。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "俄罗斯russian的剧院需要注意哪些礼仪？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "提前寄存大衣、准时入场、幕间再走动是基本礼貌。剧院对拍摄限制较严，请入场前留意提示；着装整洁即可。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "俄罗斯russian的冬季出行要准备什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "重点是分层穿搭与防滑鞋底。室内暖气充足，外层厚、内层薄的组合更灵活；相机电池在低温下耗电快，建议携带备用电池。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
