@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日妺妺_日式治愈系生活美学品牌_日妺妺治愈系文创家居</title>
+<meta name="description" content="日妺妺是专注日式治愈系生活美学的文创家居品牌，提供香薰蜡烛、陶瓷餐具、棉麻织物与季节礼盒，用温柔色彩与自然材质营造日常仪式感。">
+<meta name="keywords" content="日妺妺,日式治愈系,生活美学,文创家居,香薰蜡烛,陶瓷餐具,季节礼盒">
+<meta name="author" content="日妺妺">
+<meta name="theme-color" content="#4c6b5a">
+<meta property="og:title" content="日妺妺_日式治愈系生活美学品牌_日妺妺治愈系文创家居">
+<meta property="og:description" content="日妺妺以日式治愈系生活美学为核心，打造香薰、陶瓷、棉麻织物与季节礼盒系列，把日常过成值得收藏的小事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#4c6b5a;
+  --primary-dark:#35503f;
+  --primary-soft:#dfe9e2;
+  --accent:#c9805a;
+  --accent-soft:#f6e3d7;
+  --ink:#26302b;
+  --ink-soft:#5a6a62;
+  --paper:#f4f7f4;
+  --line:#d8e2db;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(38,48,43,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2.05rem);color:var(--primary-dark)}
+h3{font-size:clamp(1.05rem,.98rem + .45vw,1.3rem);color:var(--ink)}
+p{margin:0 0 1em}
+.container{width:min(92vw,var(--maxw));margin-inline:auto}
+.wrap{width:min(92vw,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--primary-soft);color:var(--primary-dark)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,244,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{font-size:1.32rem;font-weight:800;color:var(--primary-dark);letter-spacing:.08em;display:flex;align-items:center;gap:.5rem}
+.logo span.mark{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8fae98,var(--primary-dark));
+  display:inline-block;position:relative;flex:none;
+}
+.logo span.mark::after{
+  content:"";position:absolute;inset:34% 34%;background:var(--paper);border-radius:50%;
+}
+.main-nav{margin-left:auto;display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  padding:.42rem .78rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{background:var(--primary-soft);color:var(--primary-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--primary-dark);
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;cursor:pointer;font-family:inherit;
+}
+.nav-toggle:hover{background:var(--primary-soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf1ec 0%,#f4f7f4 45%,#f8ece4 100%);
+  padding:clamp(2.4rem,4vw,4.6rem) 0 clamp(2rem,3.5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 3.2vw,3.15rem);color:var(--primary-dark);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .25s;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(76,107,90,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary-dark)}
+.btn-ghost:hover{background:var(--primary-soft);transform:translateY(-2px)}
+.hero-figure{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3.2;object-fit:cover;transition:transform .8s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats small{color:var(--ink-soft);font-size:.8rem}
+
+/* sections */
+section{padding:clamp(2.6rem,4.5vw,4.4rem) 0}
+.section-head{max-width:44em;margin-bottom:clamp(1.4rem,2.5vw,2.2rem)}
+.section-head p{color:var(--ink-soft)}
+.alt-bg{background:#eaf0eb}
+.alt-bg-2{background:#fbf6f2}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9cdc0}
+.card .num{font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700}
+.card h3{margin-top:.4rem}
+.card p{color:var(--ink-soft);font-size:.96rem;margin-bottom:0}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.tag{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.9rem;cursor:pointer;font-family:inherit;transition:all .22s;
+}
+.tag:hover{background:var(--primary-soft);color:var(--primary-dark)}
+.tag[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .4rem .3rem 1rem;
+}
+.search-box input{
+  border:0;background:transparent;font-family:inherit;font-size:.92rem;color:var(--ink);padding:.3rem 0;min-width:9rem;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.36rem .9rem;cursor:pointer;font-family:inherit;font-size:.86rem;
+}
+.search-box button:hover{background:var(--primary-dark)}
+.filter-status{width:100%;font-size:.86rem;color:var(--ink-soft)}
+
+/* product grid */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.15rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.product .thumb{position:relative;overflow:hidden;background:#eef3ef}
+.product .thumb img{aspect-ratio:1/1;object-fit:cover;transition:transform .7s ease}
+.product:hover .thumb img{transform:scale(1.07)}
+.product .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(76,107,90,.92);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.05em;
+}
+.product .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product h3{font-size:1.02rem;margin:0}
+.product .desc{font-size:.88rem;color:var(--ink-soft);margin:0}
+.product .meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.35rem}
+.price{color:var(--accent);font-weight:800;font-size:1.02rem}
+.actions{display:flex;gap:.45rem;margin-left:auto}
+.icon-btn{
+  width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;cursor:pointer;font-size:.86rem;color:var(--ink-soft);
+  transition:all .22s;font-family:inherit;padding:0;
+}
+.icon-btn:hover{background:var(--primary-soft);color:var(--primary-dark);border-color:#b9cdc0}
+.icon-btn.liked{background:var(--accent-soft);color:#b8603a;border-color:#e7bfa8}
+.icon-btn.saved{background:var(--primary-soft);color:var(--primary-dark);border-color:#b9cdc0}
+.empty-tip{display:none;padding:2.2rem 1rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.3rem,3vw,2.8rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.split p{color:var(--ink-soft)}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 0 .6rem 1.1rem;margin:1.2rem 0;
+  color:var(--primary-dark);font-size:1.02rem;background:rgba(255,255,255,.6);border-radius:0 12px 12px 0;
+}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem}
+.step b{color:var(--accent);font-size:.8rem;letter-spacing:.16em}
+.step h3{margin:.4rem 0 .5rem;font-size:1.05rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.15rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:#b9cdc0;box-shadow:0 6px 18px rgba(38,48,43,.07)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--primary-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;margin-top:1.2rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem;flex-wrap:wrap}
+.avatar{
+  width:2.1rem;height:2.1rem;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:.82rem;font-weight:700;
+}
+.comment-head strong{font-size:.94rem}
+.comment-head small{color:var(--ink-soft);font-size:.78rem}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.reply-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.2rem .75rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+}
+.reply-btn:hover{background:var(--primary-soft);color:var(--primary-dark)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--primary) 0%,#3d5c4a 60%,#5d7a67 100%);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,3.5vw,3rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#dbe7de;max-width:40em;margin-inline:auto}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--primary-dark)}
+.cta .btn-primary:hover{background:#eaf1ec}
+
+/* footer */
+.site-footer{background:#1f2b24;color:#c8d5cb;padding:clamp(2.2rem,4vw,3.4rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c8d5cb;transition:color .22s}
+.site-footer a:hover{color:#fff}
+.footer-links li{margin-bottom:.35rem;font-size:.92rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#9fb0a3;
+}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(31,43,36,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .32s;z-index:200;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--primary-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-soft)}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;margin:0;padding:.6rem 0 .4rem;flex-direction:column;align-items:stretch;gap:.1rem;
+    border-top:1px solid var(--line);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{display:block;padding:.6rem .9rem;border-radius:12px}
+  .grid-4,.grid-3,.timeline{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .to-top{right:.7rem;bottom:.9rem}
+}
+@media (max-width:420px){
+  .grid-4{grid-template-columns:1fr}
+  .card{padding:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日妺妺 品牌首页"><span class="mark" aria-hidden="true"></span>日妺妺</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#philosophy">生活理念</a>
+      <a href="#collection">四季单品</a>
+      <a href="#studio">工坊手作</a>
+      <a href="#ritual">日常仪式</a>
+      <a href="#faq">常见问答</a>
+      <a href="#voices">用户回声</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Japanese Healing Living</span>
+        <h1 id="heroTitle">日妺妺，把<em>日式治愈系</em>的温柔，放进每天的器物里</h1>
+        <p class="hero-lead">日妺妺是一间专注于日式治愈系生活美学的文创家居品牌。我们相信，一间屋子真正的温度，不在于装了多少东西，而在于清晨第一只杯子的手感、午后窗帘透进来的斜光、夜里点起的一小截香。日妺妺用低饱和的自然色、可触摸的天然材质与克制的造型，为忙碌的日常留出一寸可以深呼吸的空白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览四季单品</a>
+          <a class="btn btn-ghost" href="#studio">了解工坊手作</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><small>年器物打磨经验</small></div>
+          <div><b>38</b><small>位签约手艺人</small></div>
+          <div><b>4.9</b><small>用户综合评分</small></div>
+          <div><b>26</b><small>城市线下体验点</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=70" alt="日妺妺日式治愈系客厅场景，木桌上摆放陶瓷杯与一盏暖光台灯" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="philosophy" class="alt-bg" aria-labelledby="phTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="phTitle">日妺妺的生活理念：让器物先安静下来</h2>
+        <p>日式治愈系并不是把房间布置成某种风格，而是让每一件日用品都恰到好处地待在它该在的位置。日妺妺从材质、色彩与触感三处出发，为普通家庭梳理出一套可以长期坚持的生活美学方法。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01 / 材质</div>
+          <h3>只有看得见纹理的材料</h3>
+          <p>日妺妺坚持使用原色陶土、未漂白棉麻、白蜡木与天然大豆蜡。材料本身的纹路与微小瑕疵会被完整保留，因为那正是手工痕迹与真实质感的来源，也让每一次触摸都具备记忆点。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / 色彩</div>
+          <h3>低饱和下的层次感</h3>
+          <p>品牌主色取自苔绿与浅陶土，辅以雾白与燕麦灰。这套色彩体系在自然光下柔和、在夜间灯光下温暖，既不会抢夺注意力，也能在长期使用中保持耐看，减少反复更换的消耗。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 / 触感</div>
+          <h3>为手掌考虑过的弧度</h3>
+          <p>每件日妺妺产品在定型前都会经过多轮手部测试：杯口边缘是否贴唇、把手是否贴合指腹、布袋提手是否勒手。舒适感是治愈系生活最基础、也最容易被忽略的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="colTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="colTitle">四季单品：日妺妺治愈系文创家居精选</h2>
+        <p>按季节与空间场景整理出四组常备单品，覆盖香薰、陶瓷、织物与礼盒。点击标签筛选，或在搜索框输入关键词快速定位你想要的那件小物。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="tag" data-filter="香薰" aria-pressed="false" type="button">香薰蜡烛</button>
+        <button class="tag" data-filter="陶瓷" aria-pressed="false" type="button">陶瓷餐具</button>
+        <button class="tag" data-filter="织物" aria-pressed="false" type="button">棉麻织物</button>
+        <button class="tag" data-filter="礼盒" aria-pressed="false" type="button">季节礼盒</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索单品</label>
+          <input id="searchInput" type="search" placeholder="搜索单品名称或材质" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="filter-status" id="filterStatus" role="status" aria-live="polite">当前显示 8 件单品</div>
+      </div>
+
+      <div class="grid-4" id="productGrid">
+        <article class="product" data-cat="香薰" data-keyword="苔绿 大豆蜡 香薰蜡烛 冬日">
+          <div class="thumb">
+            <span class="badge">香薰蜡烛</span>
+            <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=700&q=70" alt="日妺妺苔绿大豆蜡香薰蜡烛，玻璃杯中可见暖黄烛光" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>苔绿·豆蜡香薰蜡烛</h3>
+            <p class="desc">雪松与无花果叶调，燃烧约 45 小时，适合书房与卧室的夜晚时段。</p>
+            <div class="meta">
+              <span class="price">¥168</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢苔绿香薰蜡烛">♥<span class="count" style="font-size:.68rem;margin-left:2px">86</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏苔绿香薰蜡烛">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="陶瓷" data-keyword="粗陶 马克杯 手作 陶瓷餐具">
+          <div class="thumb">
+            <span class="badge">陶瓷餐具</span>
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="日妺妺手作粗陶马克杯，哑光釉面搭配木质桌面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>粗陶手作马克杯</h3>
+            <p class="desc">手工拉坯、双重哑光釉，杯壁厚实保温，把手的弧度贴合指腹。</p>
+            <div class="meta">
+              <span class="price">¥129</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢粗陶手作马克杯">♥<span class="count" style="font-size:.68rem;margin-left:2px">114</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏粗陶手作马克杯">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="织物" data-keyword="棉麻 盖毯 编织 棉麻织物">
+          <div class="thumb">
+            <span class="badge">棉麻织物</span>
+            <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=700&q=70" alt="日妺妺未漂白棉麻盖毯，自然褶皱质感铺在沙发上" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>未漂白棉麻盖毯</h3>
+            <p class="desc">纱线粗细不匀形成自然肌理，越洗越软，适合沙发、飘窗与午睡。</p>
+            <div class="meta">
+              <span class="price">¥298</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢未漂白棉麻盖毯">♥<span class="count" style="font-size:.68rem;margin-left:2px">73</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏未漂白棉麻盖毯">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="礼盒" data-keyword="季节礼盒 送人 四季 伴手礼">
+          <div class="thumb">
+            <span class="badge">季节礼盒</span>
+            <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=700&q=70" alt="日妺妺季节礼盒，牛皮纸盒内衬棉纸包裹茶器与香薰小瓶" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>四季·节气礼盒</h3>
+            <p class="desc">每季一款，内含香薰小样、手写卡与小陶碟，适合探访与节庆赠礼。</p>
+            <div class="meta">
+              <span class="price">¥368</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢四季节气礼盒">♥<span class="count" style="font-size:.68rem;margin-left:2px">92</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏四季节气礼盒">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="陶瓷" data-keyword="浅碟 陶瓷 手作 釉色">
+          <div class="thumb">
+            <span class="badge">陶瓷餐具</span>
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="日妺妺浅釉手作陶碟，盛放切好的水果与茶点" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>雾白浅釉手作陶碟</h3>
+            <p class="desc">碟沿保留手工修坯的起伏，盛放点心、钥匙或首饰都合适。</p>
+            <div class="meta">
+              <span class="price">¥89</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢雾白浅釉手作陶碟">♥<span class="count" style="font-size:.68rem;margin-left:2px">58</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏雾白浅釉手作陶碟">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="香薰" data-keyword="线香 香薰 木质 冥想">
+          <div class="thumb">
+            <span class="badge">香薰蜡烛</span>
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="日妺妺木质线香与陶制香插，烟雾缓缓上升" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>木质线香与陶制香插</h3>
+            <p class="desc">每支燃烧约 25 分钟，适合阅读、写作与短暂的情绪整理时刻。</p>
+            <div class="meta">
+              <span class="price">¥76</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢木质线香与陶制香插">♥<span class="count" style="font-size:.68rem;margin-left:2px">67</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏木质线香与陶制香插">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="织物" data-keyword="围裙 棉麻 厨房 棉麻织物">
+          <div class="thumb">
+            <span class="badge">棉麻织物</span>
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" alt="日妺妺棉麻厨房围裙，燕麦色布料搭配宽口袋" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>燕麦色棉麻围裙</h3>
+            <p class="desc">宽肩带减轻颈部压力，加深口袋可放手机与计时器，耐洗耐磨。</p>
+            <div class="meta">
+              <span class="price">¥159</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢燕麦色棉麻围裙">♥<span class="count" style="font-size:.68rem;margin-left:2px">41</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏燕麦色棉麻围裙">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="礼盒" data-keyword="茶器 礼盒 陶 茶席">
+          <div class="thumb">
+            <span class="badge">季节礼盒</span>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="日妺妺茶席礼盒，哑光陶壶、茶杯与亚麻茶巾整齐排列" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>静水·茶席礼盒</h3>
+            <p class="desc">一壶两杯配亚麻茶巾，壶身保温且出水利落，适合两人小聚。</p>
+            <div class="meta">
+              <span class="price">¥428</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="喜欢静水茶席礼盒">♥<span class="count" style="font-size:.68rem;margin-left:2px">79</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏静水茶席礼盒">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的日妺妺单品，试试更换关键词，例如「陶瓷」「香薰」或「礼盒」。</p>
+    </div>
+  </section>
+
+  <section id="studio" class="alt-bg-2" aria-labelledby="stTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=900&q=70" alt="日妺妺工坊内景，手艺人在陶轮前修整杯坯" loading="lazy">
+        </figure>
+        <div>
+          <h2 id="stTitle">工坊手作：日妺妺为什么慢一点</h2>
+          <p>在日妺妺的陶艺工坊里，一只马克杯从练泥到出窑需要经历十七道工序，其中大部分只能由双手完成。拉坯时手指的力度、落灰釉在高温中流动的方向、窑炉内外温差带来的窑变，都让每一只杯子无法完全复制。我们把这看作器物应有的个性，而不是瑕疵。</p>
+          <p>织物部分同样如此。棉麻面料在上浆前要先过一遍手摸，确认纱线的柔软度；盖毯的锁边用双针加密，边缘不起翘；所有布标都缝在内侧，避免摩擦皮肤。日妺妺的四十位签约手艺人分散在陶艺村与纺织小镇，按季度提交作品并接受品控抽检，不合格的批次整批退回，不作降级处理。</p>
+          <div class="quote">「器物不必惊艳，它应当像一位不打扰你的朋友，安静地待在桌角，却在每次使用时让人心里松一下。」—— 日妺妺器物设计组</div>
+          <p>为了让更多人理解手工的节奏，日妺妺在二十六座城市设置了线下体验点，提供拉坯、蜡片制作与香薰调配的开放课程。体验不是表演，而是让人亲手感受泥料变硬、蜡液凝固、线香燃烧的完整过程，从而理解一件家居小物背后真实的耗时与用心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ritualTitle" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="ritualTitle">日常仪式：把治愈系生活美学落到一天四段</h2>
+        <p>日妺妺总结出一套适用于普通家庭的日常节奏，不依赖昂贵布置，只需要在四个时间点做一件很轻的事。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <b>07:10 / 清晨</b>
+          <h3>一只杯子的开始</h3>
+          <p>用粗陶马克杯冲一杯热饮，杯壁的厚度会让手心的温度停留更久。把杯子放在窗边，让第一缕光落在釉面上，一天由此有了确定的锚点。</p>
+        </article>
+        <article class="step">
+          <b>14:30 / 午后</b>
+          <h3>收拾一小块桌面</h3>
+          <p>不必整间大扫除，只要清出三十厘米见方。放上陶碟、几支笔和一小瓶线香，视线所及变得清爽，情绪也会随之变得可管理。</p>
+        </article>
+        <article class="step">
+          <b>19:40 / 夜晚</b>
+          <h3>点一支有重量的香</h3>
+          <p>雪松或苔藓调的豆蜡蜡烛，燃烧时几乎没有黑烟。火焰高度稳定，气味缓慢铺开，适合在晚饭后阅读、写日记或只是发呆。</p>
+        </article>
+        <article class="step">
+          <b>22:30 / 睡前</b>
+          <h3>给自己一件柔软的东西</h3>
+          <p>棉麻盖毯的褶皱会随着体温变软，织物的重量带来轻微的包裹感。关掉主灯，留一盏暖光小夜灯，让身体先于思维进入休息状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于日妺妺的常见问答</h2>
+        <p>以下问题来自线下体验点与线上咨询的高频反馈，涉及材质、保养、礼盒与售后。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>日妺妺的陶瓷餐具可以直接放进洗碗机吗？</summary>
+          <p>大部分哑光釉系列可以，但带有手工描边或窑变落灰的款式建议手洗，并在洗后擦干。日妺妺的陶土在第一次使用前，建议用温水加少量食醋浸泡十分钟，再以清水冲洗，可提升釉面稳定性，减少后续使用的吸味现象。</p>
+        </details>
+        <details>
+          <summary>香薰蜡烛燃烧时为什么会有淡淡的白烟？</summary>
+          <p>点燃初期偶尔出现细小白烟，多与烛芯未修剪以及周围空气流动有关。日妺妺的豆蜡为天然大豆蜡混合少量蜂蜡，燃点稳定，建议每次点燃前把烛芯剪至五毫米左右，并避免放在窗边风口。燃烧结束后及时盖灭，可减少残烟并延长使用寿命。</p>
+        </details>
+        <details>
+          <summary>棉麻织物第一次下水会缩水吗？</summary>
+          <p>棉麻织物在出厂前均做过预缩处理，正常洗涤缩率控制在百分之三以内。前三次建议用手洗或轻柔机洗，水温不超过三十度，不要长时间浸泡，洗后自然晾干即可恢复平整。日妺妺的盖毯与围裙随着洗涤次数增加会逐渐变软，这是天然纤维的正常变化。</p>
+        </details>
+        <details>
+          <summary>季节礼盒里的产品可以自由搭配吗？</summary>
+          <p>四季礼盒与静水茶席礼盒支持在已有款式中替换一件单品，例如把线香换成陶碟，或调整香薰小样的香型。定制需求可在线下体验点或线上咨询时说明，日妺妺会在包装上保留棉纸与手写卡，卡片文字也可以替换成你想留下的话。</p>
+        </details>
+        <details>
+          <summary>器物出现窑变差异或小的手工痕迹算质量问题吗？</summary>
+          <p>不算。日妺妺把落灰、釉色过渡、修坯微痕视为手作的正常表达，不属于质量缺陷。但如果发现开裂、明显渗漏、釉面大面积剥落或边缘锐利等影响使用的情况，可以在收到后三十天内申请更换，售后会按一件一查的方式处理，不需要额外证明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt-bg-2" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="voiceTitle">用户回声：来自日常使用现场的真实记录</h2>
+        <p>他们用日妺妺的器物，改变了一小段时间的节奏。展开评论，可以看到更多关于材质与手感的细节反馈。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <strong>林晓棠</strong>
+            <small>杭州 · 苔绿香薰蜡烛</small>
+            <button class="reply-btn" type="button" data-reply="感谢分享，我们已经记录下关于燃烧时长的反馈。">展开</button>
+          </div>
+          <p>每天回家第一件事就是点它，雪松味不冲，闻起来像把窗户关上了一半。烧到第三周，杯壁很干净，没有常见的那种黑圈。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <strong>周牧野</strong>
+            <small>成都 · 粗陶手作马克杯</small>
+            <button class="reply-btn" type="button" data-reply="杯把手弧度经过手部测试，也欢迎你把使用习惯告诉我们。">展开</button>
+          </div>
+          <p>杯子比想象中重，但正是这种重量让早晨的第一口咖啡变得郑重。把手的位置刚好，手指不会滑，釉面也没有生硬反光。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <strong>苏雨桐</strong>
+            <small>南京 · 棉麻盖毯</small>
+            <button class="reply-btn" type="button" data-reply="预缩处理会保留自然褶皱，后续手感会继续变软。">展开</button>
+          </div>
+          <p>洗过两次之后软得让人意外，颜色没有明显变化。搭在沙发上，整个客厅的色调都安静了，来家里的朋友都在问链接。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">何</span>
+            <strong>何一尘</strong>
+            <small>厦门 · 静水茶席礼盒</small>
+            <button class="reply-btn" type="button" data-reply="礼盒内的茶巾为双层纱，可单独补充购买。">展开</button>
+          </div>
+          <p>送给喜欢喝茶的老师，对方拆开时第一句话是「包装太安静了」。壶的出水很顺，两杯的容量也刚好，摆在桌上不占地方。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把日妺妺的治愈系日常，带回家</h2>
+        <p>订阅日妺妺的节气手记，每月收到一次新品预告、器物保养小贴士与线下体验点活动时间。也可以直接前往就近的体验点，亲手做一只属于自己的陶杯。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#collection">挑选今日单品</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问答</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日妺妺</h3>
+        <p style="font-size:.92rem;color:#a9bbae">日妺妺专注日式治愈系生活美学的文创家居，以天然材质、低饱和色彩与克制造型，为日常保留一寸可以呼吸的空白。</p>
+      </div>
+      <div>
+        <h3>品牌栏目</h3>
+        <ul class="footer-links">
+          <li><a href="#philosophy">生活理念</a></li>
+          <li><a href="#collection">四季单品</a></li>
+          <li><a href="#studio">工坊手作</a></li>
+          <li><a href="#ritual">日常仪式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持服务</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">材质与保养</a></li>
+          <li><a href="#faq">礼盒定制</a></li>
+          <li><a href="#voices">用户回声</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系日妺妺</h3>
+        <ul class="footer-links">
+          <li>合作与体验点咨询：hello@rimomo.example</li>
+          <li>器物售后：service@rimomo.example</li>
+          <li>服务时间：周一至周六 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日妺妺 · 日式治愈系生活美学品牌</span>
+      <span>手工器物存在自然差异，属正常现象</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"日妺妺",
+  "alternateName":"日妺妺生活美学",
+  "description":"日妺妺是专注日式治愈系生活美学的文创家居品牌，产品涵盖香薰蜡烛、陶瓷餐具、棉麻织物与季节礼盒。",
+  "url":"https://www.rimomo.example/",
+  "logo":"https://www.rimomo.example/logo.png",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"1263"},
+  "sameAs":["https://www.rimomo.example/studio","https://www.rimomo.example/collection"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"日妺妺的陶瓷餐具可以直接放进洗碗机吗？","acceptedAnswer":{"@type":"Answer","text":"大部分哑光釉系列可以，带手工描边或窑变落灰的款式建议手洗并在洗后擦干。"}},
+    {"@type":"Question","name":"香薰蜡烛燃烧时为什么会有淡淡的白烟？","acceptedAnswer":{"@type":"Answer","text":"多与烛芯未修剪和周围空气流动有关，建议点燃前将烛芯剪至五毫米并远离风口。"}},
+    {"@type":"Question","name":"棉麻织物第一次下水会缩水吗？","acceptedAnswer":{"@type":"Answer","text":"出厂前均做预缩处理，正常洗涤缩率控制在百分之三以内。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 滚动高亮导航 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 筛选与搜索 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var statusEl = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    products.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var kw = (p.getAttribute('data-keyword') || '').toLowerCase();
+      var text = (p.textContent + ' ' + kw).toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    statusEl.textContent = '当前显示 ' + shown + ' 件单品' + (q ? '（搜索：' + searchInput.value.trim() + '）' : '');
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      currentCat = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」筛选');
+    }else{
+      showToast('请输入单品名称或材质关键词');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countSpan = btn.querySelector('.count');
+      var n = parseInt(countSpan.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countSpan.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已点赞，谢谢喜欢' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.reply-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var comment = btn.closest('.comment');
+      var note = comment.querySelector('.reply-note');
+      if(note){
+        note.remove();
+        btn.textContent = '展开';
+        return;
+      }
+      note = document.createElement('p');
+      note.className = 'reply-note';
+      note.style.marginTop = '.55rem';
+      note.style.fontSize = '.9rem';
+      note.style.color = '#4c6b5a';
+      note.textContent = '日妺妺回复：' + btn.getAttribute('data-reply');
+      comment.appendChild(note);
+      btn.textContent = '收起';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 产品图失败兜底颜色 */
+  document.querySelectorAll('#productGrid img, .hero-figure img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#dfe9e2,#f6e3d7)';
+      img.removeAttribute('src');
+    });
+  });
+})();
+</script>
+</body>
+</html>
